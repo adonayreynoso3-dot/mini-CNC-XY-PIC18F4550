@@ -1,4 +1,4 @@
-//================ LCD ================================
+// LCD 
 sbit LCD_RS at RB0_bit;
 sbit LCD_EN at RB1_bit;
 sbit LCD_D4 at RB2_bit;
@@ -13,28 +13,23 @@ sbit LCD_D5_Direction at TRISB3_bit;
 sbit LCD_D6_Direction at TRISB4_bit;
 sbit LCD_D7_Direction at TRISB5_bit;
 
-//=====================================================
+
 // DRIVERS
-//=====================================================
 #define X_STEP LATA.F0
 #define Y_STEP LATA.F2
 
 #define X_DIR  LATD.F0
 #define Y_DIR  LATD.F1
 
-//=====================================================
+
 // BOTONES
-//=====================================================
 #define BTN_CUADRADO  PORTC.F0
 #define BTN_TRIANGULO PORTC.F1
 #define BTN_ROMBO     PORTC.F2
 
-//=====================================================
 long i;
 
-//=====================================================
 // PASO MOTOR X
-//=====================================================
 void PasoX(){
    X_STEP = 1;
    Delay_us(1500);
@@ -42,9 +37,7 @@ void PasoX(){
    Delay_us(1500);
 }
 
-//=====================================================
 // PASO MOTOR Y
-//=====================================================
 void PasoY(){
    Y_STEP = 1;
    Delay_us(1500);
@@ -52,9 +45,8 @@ void PasoY(){
    Delay_us(1500);
 }
 
-//=====================================================
+
 // PASO XY
-//=====================================================
 void PasoXY(){
    X_STEP = 1;
    Y_STEP = 1;
@@ -64,9 +56,8 @@ void PasoXY(){
    Delay_us(1500);
 }
 
-//=====================================================
+
 // MOVER X
-//=====================================================
 void MoverX(long pasos, char dir){
    X_DIR = dir;
    for(i=0; i<pasos; i++){
@@ -74,9 +65,7 @@ void MoverX(long pasos, char dir){
    }
 }
 
-//=====================================================
 // MOVER Y
-//=====================================================
 void MoverY(long pasos, char dir){
    Y_DIR = dir;
    for(i=0; i<pasos; i++){
@@ -84,9 +73,8 @@ void MoverY(long pasos, char dir){
    }
 }
 
-//=====================================================
+
 // MOVER XY
-//=====================================================
 void MoverXY(long pasos, char dirX, char dirY){
    X_DIR = dirX;
    Y_DIR = dirY;
@@ -95,9 +83,8 @@ void MoverXY(long pasos, char dirX, char dirY){
    }
 }
 
-//=====================================================
 // CUADRADO ~8cm
-//=====================================================
+
 void DibujarCuadrado(){
    Lcd_Cmd(_LCD_CLEAR);
    Lcd_Out(1,1,"DIBUJANDO");
@@ -109,9 +96,8 @@ void DibujarCuadrado(){
    MoverY(2000,0);
 }
 
-//=====================================================
+
 // TRIANGULO ~8cm
-//=====================================================
 void DibujarTriangulo(){
    Lcd_Cmd(_LCD_CLEAR);
    Lcd_Out(1,1,"DIBUJANDO");
@@ -125,9 +111,7 @@ void DibujarTriangulo(){
    MoverXY(1000, 0, 0);
 }
 
-//=====================================================
 // ROMBO ~5cm
-//=====================================================
 void DibujarRombo(){
    Lcd_Cmd(_LCD_CLEAR);
    Lcd_Out(1,1,"DIBUJANDO");
@@ -166,9 +150,9 @@ void main() {
    Lcd_Out(1,1," SISTEMA OK ");
 
    while(1){
-      //=================================
+      
       // CUADRADO
-      //=================================
+   
       if(BTN_CUADRADO == 0){
          Delay_ms(200);
          DibujarCuadrado();
@@ -177,9 +161,7 @@ void main() {
          Lcd_Out(1,1," SISTEMA OK ");
       }
 
-      //=================================
       // TRIANGULO
-      //=================================
       if(BTN_TRIANGULO == 0){
          Delay_ms(200);
          DibujarTriangulo();
@@ -188,9 +170,8 @@ void main() {
          Lcd_Out(1,1," SISTEMA OK ");
       }
 
-      //=================================
+      
       // ROMBO
-      //=================================
       if(BTN_ROMBO == 0){
          Delay_ms(200);
          DibujarRombo();
