@@ -34,7 +34,39 @@ Diseño, simulación e implementación física de una máquina CNC de dos ejes (
 | `BTN_CUADRADO` | `RC0` | Selección de rutina Cuadrado |
 | `BTN_TRIANGULO` | `RC1` | Selección de rutina Triángulo |
 | `BTN_ROMBO` | `RC2` | Selección de rutina Rombo |
+# 2-Axis (X-Y) CNC Plotter — PIC18F4550 Embedded Controller
 
+![MCU](https://img.shields.io/badge/MCU-PIC18F4550-blue?style=flat-square)
+![Language](https://img.shields.io/badge/Firmware-C%20(MikroC%20PRO)-orange?style=flat-square)
+![CAD](https://img.shields.io/badge/CAD-SolidWorks%202025-red?style=flat-square)
+![Simulation](https://img.shields.io/badge/EDA-Proteus%208-green?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
+
+End-to-end design, simulation, and hardware implementation of a low-cost **2-Axis (X-Y) CNC Plotter** driven by a **Microchip PIC18F4550** microcontroller. Developed as a capstone project for *Embedded Systems Problem-Solving Seminar* (B.S. in Robotics Engineering — CUCEI, University of Guadalajara).
+
+<p align="center">
+  <img src="assets/cnc_prototype.jpg" alt="Mini CNC XY Prototype" width="600"/>
+</p>
+
+---
+
+## System Architecture
+
+```text
++-------------------+       STEP / DIR        +-------------------+       24V Phases       +------------------+
+|                   | ----------------------> |  DRV8825 Driver X | ---------------------> |  NEMA 17 Stepper |
+|   PIC18F4550      |                         +-------------------+                        |     (X-Axis)     |
+|   Microcontroller |       STEP / DIR        +-------------------+       24V Phases       +------------------+
+|   (MikroC PRO)    | ----------------------> |  DRV8825 Driver Y | ---------------------> |  NEMA 17 Stepper |
+|                   |                         +-------------------+                        |     (Y-Axis)     |
++-------------------+                                                                      +------------------+
+   ^             |
+   | Pushbuttons | 4-bit Parallel Bus
+   | (RC0-RC2)   v
++-------------------+
+|  16x2 LCD HMI &   |
+|  Physical Controls|
++-------------------+
 ## 📂 Estructura del Repositorio
 * `/codigo`: Código fuente en C (`Proyecto_Final.c`) y archivo compilado listo para grabar (`Proyecto_Final.hex`).
 * `/documentacion`: Reporte técnico completo con diagramas, cálculos y pruebas en Proteus (`Reporte_Proyecto_Final.pdf`).
