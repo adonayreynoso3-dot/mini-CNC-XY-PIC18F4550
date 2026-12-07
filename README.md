@@ -2,7 +2,7 @@
 
 Diseño, simulación e implementación física de una máquina CNC de dos ejes (X-Y) de bajo costo orientada al trazado automatizado de figuras geométricas, desarrollada como proyecto final para la materia de **Seminario de Solución de Problemas de Sistemas Embebidos** (Ingeniería en Robótica - CUCEI, Universidad de Guadalajara).
 
-![Prototipo Mini CNC](assets/ensamblaje_cnc.jepg)
+![Prototipo Mini CNC](assets/prototipo_cnc.jepg)
 
 ## 🚀 Características Principales
 * **Control Embebido:** Microcontrolador **PIC18F4550** programado en C utilizando **MikroC PRO for PIC**.
@@ -45,7 +45,7 @@ Diseño, simulación e implementación física de una máquina CNC de dos ejes (
 End-to-end design, simulation, and hardware implementation of a low-cost **2-Axis (X-Y) CNC Plotter** driven by a **Microchip PIC18F4550** microcontroller. Developed as a capstone project for *Embedded Systems Problem-Solving Seminar* (B.S. in Robotics Engineering — CUCEI, University of Guadalajara).
 
 <p align="center">
-  <img src="assets/cnc_prototype.jepg" alt="Mini CNC XY Prototype" width="600"/>
+  <img src="assets/prototipo_cnc.jepg" alt="Mini CNC XY Prototype" width="600"/>
 </p>
 
 ---
