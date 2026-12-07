@@ -52,7 +52,7 @@ End-to-end design, simulation, and hardware implementation of a low-cost **2-Axi
 
 ## System Architecture
 
-```text
+
 +-------------------+       STEP / DIR        +-------------------+       24V Phases       +------------------+
 |                   | ----------------------> |  DRV8825 Driver X | ---------------------> |  NEMA 17 Stepper |
 |   PIC18F4550      |                         +-------------------+                        |     (X-Axis)     |
@@ -75,3 +75,4 @@ End-to-end design, simulation, and hardware implementation of a low-cost **2-Axi
 ## 👥 Autores
 * **Adonay Reynoso Jaimes**
 * **Jorge Avila Avila**
+```text
