@@ -16,7 +16,7 @@ Diseño, simulación e implementación física de una **máquina CNC plotter de 
 
 ## Arquitectura del Sistema
 
-El sistema está dividido en cuatro dominios acoplados: **Interfaz Usuario (HMI)**, **Procesamiento y Control Determinístico (MCU)**, **Etapa de Potencia y Conmutación** y **Transmisión Mecánica Cartesiana**.
+El sistema está dividido en cuatro dominios acoplados: **Procesamiento y Control Determinístico (MCU)**, **Etapa de Potencia y Conmutación** y **Transmisión Mecánica Cartesiana**.
 
 ```mermaid
 flowchart LR
