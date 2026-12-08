@@ -160,9 +160,8 @@ El funcionamiento general del sistema es el siguiente:
 ## 4. Hardware y componentes
 
 ### 4.1. Microcontrolador PIC18F4550
-
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/PIC18F4550.jpg" alt="Microcontrolador PIC18F4550" width="300">
+  <img src="assets/PIC18F4550.jpeg" alt="Microcontrolador PIC18F4550" width="650">
 </p>
 
 El PIC18F4550 constituye la unidad central de procesamiento del proyecto.
@@ -177,9 +176,8 @@ Sus principales responsabilidades son:
 - Actualizar la pantalla LCD.
 
 ### 4.2. Motores paso a paso NEMA 17
-
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/NEMA17_stepper_motor.jpg" alt="Motor paso a paso NEMA 17" width="300">
+  <img src="assets/NEMA17_stepper_motor.jpeg" alt="Motor paso a paso NEMA 17" width="350">
 </p>
 
 Se utilizan dos motores paso a paso bipolares NEMA 17, uno para cada eje.
@@ -199,7 +197,7 @@ Los motores permiten controlar el desplazamiento de los carros mecánicos median
 ### 4.3. Drivers DRV8825
 
 <p align="center">
-  <img src="https://www.pololu.com/picture/view/0J4234" alt="Driver de motor paso a paso DRV8825" width="300">
+  <img src="assets/DRV8825.jpeg" alt="Driver de motor paso a paso DRV8825" width="350">
 </p>
 
 Los módulos DRV8825 funcionan como interfaces de potencia entre el PIC18F4550 y los motores NEMA 17.
