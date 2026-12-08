@@ -792,18 +792,6 @@ Las pruebas físicas demostraron la capacidad del prototipo para realizar trazad
 
 En conjunto, el proyecto representa una aplicación práctica de los sistemas embebidos y la robótica, proporcionando una base para futuras implementaciones de máquinas CNC de mayor precisión y complejidad.
 
----
-
-## 16. Licencia
-
-Este proyecto se distribuye bajo la licencia **MIT**.
-
-Puedes consultar los términos completos en el archivo [LICENSE](LICENSE).
-
-Copyright (c) 2026 Adonay Reynoso.
-
----
-
 ## 17. Créditos
 
 Proyecto desarrollado por estudiantes de Ingeniería en Robótica de la Universidad de Guadalajara, Centro Universitario de Ciencias Exactas e Ingenierías (CUCEI).
