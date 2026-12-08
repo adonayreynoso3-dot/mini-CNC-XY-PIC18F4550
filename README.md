@@ -274,7 +274,14 @@ Cada eje está constituido por un motor paso a paso, un husillo de transmisión,
 - Rodamientos lineales SC8UU.
 - Acoplamientos flexibles entre motores y husillos.
 - Herramienta de escritura instalada en el carro móvil.
+  
+<p align="center">
+  <img src="assets/sold_1.jpeg" alt="Vista de líneas ocultas del ensamblaje" width="700">
+</p>
 
+<p align="center">
+  <img src="assets/solid_2.jpeg" alt="Vista sólida sombreada de la estructura" width="700">
+</p>
 ### 5.2. Área de trabajo
 
 | Parámetro | Valor |
